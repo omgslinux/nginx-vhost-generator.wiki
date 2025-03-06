@@ -7,7 +7,7 @@ When this situation is identified, arises the need for a custom template for tha
 Templates are stored in the <code>_templates/</code> dir, with the pattern _vhosttype_<code>_template.inc</code>
 
 # How do I use a template?
-Well, you have to do nothing with a template, because it contains the customized data for the vhost. What you do need to use is the example file for your vhost type. Also, you may need to modify a conf file.
+Well, you have to do nothing with a template, because it contains the customized data for the vhost. What you do need to use is the example file for your vhost type. Also, you may need to check the contents of some conf files.
 
 # What is an example file and how do I use it?
 Example files have the same pattern as templates, but instead, they are stored in <code>_examples/</code> directory, with the pattern _vhosttype_<code>_example.inc</code>. Each example file has the basic data, common to all examples, and specific data linked to the vhost type. The examples files have bash rules, so make sure you fill data according to bash rules. Also, check the corresponding template page in this wiki to find info about the specific variables, in case of doubt.
@@ -45,7 +45,7 @@ As starting point, remember that any variable defined in any example or template
 * There's an extra variable, WELLKNOWN_DIR, whose purpose is, if defined, to indicate the <code>.well-known/acme-challenge</code> directory for letsencrypt to manage certificates. This directory must exist and have proper write permissions for certbot to work.
 
 # What is a conf file?
-Some templates need extra management for nginx. This can be the php-fpm related configuration for php websites, or any other. Take a look at the templates page for instructions about the conf files.
+Some templates need extra management for nginx. In this case, you just have to verify, after creating the vhost, that the files located in <code>/etc/nginx/conf.d</code> have the proper settings. This can be the php-fpm related configuration for php websites, or any other. Take a look at the specific template page for instructions about its conf files.
 
 # Supported templates
 * [[dokuwiki]]
