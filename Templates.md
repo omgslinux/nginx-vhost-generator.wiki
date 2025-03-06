@@ -31,35 +31,35 @@ Let's take a look at the proxy template:
  
 
 As starting point, remember that any variable defined in any example or template file, can have a default value if defined in <code>defaults.inc</code> file.
-* The VHOST_TYPE variable comes with the template and must remain untouched
-* The SERVER variable is the non-FQDN name for the vhost
-* The SUFFIX variable should contain the domain suffix. Usually, you can define a common SUFFIX in <code>defaults.inc</code> and comment in the vhost file. If not the case, the SUFFIX defined at vhost level, overwrites the default value.
-* The DOCROOT variable specifies the document root for the vhost.
-* The HTTP_PORT variable defines the port for http requests.
-* The HTTPS_PORT variable defines the port for https requests.
-* The HTTP_REDIRECT variable, if defined, creates a block so every http request to $HTTP_PORT is redirected to https and $HTTPS_PORT
-* The SSL_CERTIFICATE, if not unset, is the key for creating a https block. It defaults to the letsencrypt directory.
-* The SSL_CERTIFICATE_KEY is just the private key of the SSL_CERTIFICATE variable
-* The SSL_CLIENT_CERTIFICATE enables client verification, with the type defined in SSL_VERIFY_CLIENT.
-
-* There's an extra variable, WELLKNOWN_DIR, whose purpose is, if defined, to indicate the <code>.well-known/acme-challenge</code> directory for letsencrypt to manage certificates. This directory must exist and have proper write permissions for certbot to work.
+* The `VHOST_TYPE` variable comes with the template and must remain untouched
+* The `SERVER` variable is the non-FQDN name for the vhost
+* The `SUFFIX` variable should contain the domain suffix. Usually, you can define a common `SUFFIX` in <code>defaults.inc</code> and comment in the vhost file. If not the case, the `SUFFIX` defined at vhost level, overwrites the default value.
+* The `DOCROOT` variable specifies the document root for the vhost.
+* The `HTTP_PORT` variable defines the port for http requests.
+* The `HTTPS_PORT` variable defines the port for https requests.
+* The `HTTP_REDIRECT` variable, if defined, creates a block so every http request to $HTTP_PORT is redirected to https and $HTTPS_PORT
+* The `SSL_CERTIFICATE`, if not unset, is the key for creating a https block. It defaults to the letsencrypt directory.
+* The `SSL_CERTIFICATE_KEY` is just the private key of the `SSL_CERTIFICATE` variable
+* The `SSL_CLIENT_CERTIFICATE` enables client verification. It should contain the full path to the CA certificate, with the verification type defined in `SSL_VERIFY_CLIENT`.
+* Not included in the examples, you can define an <code>EXTRA_BLOCK</code> variable in your vhost definition for adding extra settings. That block will be added at the bottom of the generated config file.
+* There's an extra variable, `WELLKNOWN_DIR`, whose purpose is, if defined, to indicate the <code>.well-known/acme-challenge</code> directory for letsencrypt to manage certificates. This directory must exist and have proper write permissions for certbot to work.
 
 # What is a conf file?
 Some templates need extra management for nginx. In this case, you just have to verify, after creating the vhost, that the files located in <code>/etc/nginx/conf.d</code> have the proper settings. This can be the php-fpm related configuration for php websites, or any other. Take a look at the specific template page for instructions about its conf files.
 
 # Supported templates
 * [[dokuwiki]]
-* drupal
+* [[drupal]]
 * java
 * mailman
 * matomo
-* mediawiki
+* [[mediawiki]]
 * [[nextcloud]]
 * odoo
 * [[php]]
-* piwik
+* [[piwik]]
 * [[proxy]]
-* redmine
+* [[redmine]]
 * ruby
 * [[symfony]]
 * [[wordpress]]
