@@ -1,13 +1,12 @@
-# nginx-vhost-generator
-Bash scripts for generating nginx vhost config files
+# Introduction
+The project consist of a main bash script for generating nginx vhost config files.
 
-These scripts intend to generate vhost config files, along with the links and log stuff
+The script intends to generate vhost config files, along with the links and log stuff
 to have a kind of automated vhost generator for nginx.
 
-The scenario is that you may want to have a site and have the chance to access via http and/or https,
-and you find somehow hard to write, copy, etc new config from existing (or not) any other config file,
-together with copying/pasting and other tasks that are error prone. Also, you may have to go to some website, search the web, etc and deal with
-somehow stuff and sometimes difficult (or even wrong) instructions. Instead, you just have to define the necessary
+The scenario is that you may want to have a site, together with chances like accessing via http and/or https,
+and you find somehow hard to write, copy, etc new config from any other existing (or not) config file,
+together with copying/pasting and other tasks that are error prone. Also, you may have to go to some website, search the web, etc and deal with several stuff with sometimes difficult (or even wrong) instructions. Instead, you just have to define the necessary
 parameters for the config file for your vhost type to be automatically generated for you.
 
 Usage
