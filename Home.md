@@ -11,7 +11,7 @@ parameters for the config file for your vhost type to be automatically generated
 
 Installation
 ============
-* Clone the repository anywhere (recommended from <code>/etc/nginx</code>). In any case, you will have to copy or move so the repository directory is <code>/etc/nginx/&lt;repo&gt;</code>.
+* Clone the repository anywhere (recommended from <code>/etc/nginx</code>). In any case, you will have to copy or move so the repository directory is <code>/etc/nginx/&lt;repo&gt;</code>. This is what we call the working directory.
 * Duplicate the <code>defaults.inc_dist</code> file and name it <code>defaults.inc</code>, which will have your common default variables for any vhost.
 * Set any defaults for your needs, theorically common variables for most (or all) sites. When creating a vhost definition, you can redefine there any variable existing in this file, even if it is not in the example of the definition.
 
