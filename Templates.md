@@ -61,6 +61,7 @@ Some templates need extra management for nginx. In this case, you just have to v
 * [[proxy]]
 * [[redmine]]
 * ruby
+* [[static]]
 * [[symfony]]
 * [[wordpress]]
 
