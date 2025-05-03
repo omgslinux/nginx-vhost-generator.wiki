@@ -1,0 +1,1 @@
+The static template has the purpose to manage static sites when there's no need to use any engine to interpretate the contents. It provides what a copy of the default site would be, with the proper modifications according to the common variables for every template, including redirect to https.
